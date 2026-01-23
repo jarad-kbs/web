@@ -20,7 +20,7 @@ export default function Button({
 
   const variantStyles = {
     primary: 'bg-orange-500 text-white hover:bg-orange-600 focus:ring-orange-500 transform hover:scale-105',
-    secondary: 'bg-white text-orange-500 border-2 border-orange-500 hover:bg-orange-500 hover:text-white focus:ring-orange-500 transform hover:scale-105',
+    secondary: 'bg-white text-orange-600 hover:bg-orange-500 hover:text-white focus:ring-orange-500 transform hover:scale-105',
   };
 
   const combinedClassName = `${baseStyles} ${variantStyles[variant]} ${className}`;

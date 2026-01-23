@@ -27,12 +27,12 @@ export default function Home() {
       <main className="md:ml-24 relative z-10">
         {/* Text Section */}
         <div id="home" className="px-6 md:px-12 py-16 md:py-24 min-h-[600px] md:min-h-[700px] flex items-center">
-          <div className="max-w-4xl">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-8 leading-tight drop-shadow-[0_4px_8px_rgba(0,0,0,0.8)]">
+          <div className="max-w-4xl bg-black/20 backdrop-blur-sm p-8 rounded-2xl">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-8 leading-tight drop-shadow-[0_2px_2px_rgba(0,0,0,1)] [text-shadow:_2px_2px_8px_rgb(0_0_0_/_80%),_0_0_20px_rgb(0_0_0_/_60%)]">
               Coexistence for Oregon&apos;s Waterways
             </h1>
 
-            <p className="text-lg md:text-xl text-white mb-10 leading-relaxed max-w-3xl drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
+            <p className="text-lg md:text-xl text-white mb-10 leading-relaxed max-w-3xl drop-shadow-[0_2px_2px_rgba(0,0,0,1)] [text-shadow:_1px_1px_4px_rgb(0_0_0_/_80%),_0_0_12px_rgb(0_0_0_/_50%)]">
               We help Oregon landowners, communities, and agencies manage water and wildlife
               harmoniously through coexistence solutions that reduce flooding, restore habitat,
               and keep beavers on the landscape.
@@ -43,27 +43,23 @@ export default function Home() {
                 Explore Our Strategies
               </Button>
               <Button variant="secondary" href="#contact">
-                Fix Your Flooding!
+                Get In Touch
               </Button>
             </div>
           </div>
         </div>
 
-        <div className="py-12">
-          <div className="relative bg-white shadow-2xl overflow-hidden ml-6 md:ml-12">
-            <div className="absolute -left-2 -top-2 w-4 h-4 bg-slate-500 rounded-full"></div>
+        <div className="py-12 px-6 md:px-12 space-y-12">
+          <div className="relative bg-black/20 backdrop-blur-sm shadow-2xl overflow-hidden rounded-2xl">
             <Strategies />
-            <div className="absolute -left-2 -bottom-2 w-4 h-4 bg-slate-500 rounded-full"></div>
           </div>
 
-          <div className="relative bg-white shadow-2xl overflow-hidden ml-6 md:ml-12">
+          <div className="relative bg-black/20 backdrop-blur-sm shadow-2xl overflow-hidden rounded-2xl">
             <Philosophy />
-            <div className="absolute -left-2 -bottom-2 w-4 h-4 bg-slate-500 rounded-full"></div>
           </div>
 
-          <div className="relative bg-white shadow-2xl overflow-hidden ml-6 md:ml-12">
+          <div className="relative bg-black/20 backdrop-blur-sm shadow-2xl overflow-hidden rounded-2xl">
             <Contact />
-            <div className="absolute -left-2 -bottom-2 w-4 h-4 bg-slate-500 rounded-full"></div>
           </div>
         </div>
       </main>

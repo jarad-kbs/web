@@ -11,7 +11,7 @@ export default function Strategies() {
       subtitle: 'DEVICES THAT LET WATER FLOW',
       description:
         'Pond levelers are flow devices installed through beaver dams to regulate water levels without triggering their building instincts. By quietly draining excess water, they prevent flooding of roads, fields, or yards while allowing beavers to maintain their habitat. This coexistence tool protects property and preserves the ecological value of wetlands',
-      image: '/pond-leveler.jpg',
+      image: '/Pond Leveler 1.jpeg',
       icon: <Waves className="w-5 h-5 text-white" />,
     },
     {
@@ -19,7 +19,7 @@ export default function Strategies() {
       subtitle: 'FLEXIBLE WATER MANAGEMENT',
       description:
         'Beavers often target culverts for damming, which can block water flow and cause costly flooding or road damage. Culvert protection devices provide a humane, effective solution—maintaining natural beaver activity while keeping infrastructure safe. We design and install barriers that balance ecosystem needs with property and community resilience',
-      image: '/culvert-protection.jpg',
+      image: '/Culvert Clogged.jpeg',
       icon: <Shield className="w-5 h-5 text-white" />,
     },
     {
@@ -27,7 +27,7 @@ export default function Strategies() {
       subtitle: 'PROTECTING YOUR RESOURCES',
       description:
         'We protect vulnerable trees from beaver chewing by installing sturdy wire mesh around trunks. This simple, non-invasive method allows beavers to thrive without losing valuable shade trees, riparian buffers, or landscaping. Tree caging balances ecological benefits with landowner needs, ensuring both forests and waterways remain resilient',
-      image: '/tree-caging.jpg',
+      image: '/Chewed Tree.jpeg',
       icon: <TreePine className="w-5 h-5 text-white" />,
     },
   ];
