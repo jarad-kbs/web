@@ -33,9 +33,6 @@
   --color-primary: var(--primary);
   --color-accent: var(--accent);
   --font-sans: var(--font-satoshi);
-  --font-mono: var(--font-jetbrains-mono);
-  --font-work-sans: var(--font-work-sans);
-  --font-garamond: var(--font-eb-garamond);
 }
 
 @media (prefers-color-scheme: dark) {

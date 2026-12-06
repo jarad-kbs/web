@@ -1,14 +1,7 @@
 import type { Metadata } from "next";
-import { JetBrains_Mono } from "next/font/google";
 import localFont from "next/font/local";
 import { Analytics } from "@vercel/analytics/react";
 import "./globals.css";
-
-const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-jetbrains-mono",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-});
 
 const satoshi = localFont({
   src: [
@@ -24,28 +17,58 @@ const satoshi = localFont({
   variable: "--font-satoshi",
 });
 
-const workSans = localFont({
-  src: "../../public/fonts/WorkSans-Variable.ttf",
-  variable: "--font-work-sans",
-});
-
-const ebGaramond = localFont({
-  src: "../../public/fonts/EBGaramond-Variable.ttf",
-  variable: "--font-eb-garamond",
-});
+const siteUrl = "https://www.keystonebeaverstrategies.com";
+const siteTitle =
+  "Beaver Conflict Solutions & Coexistence | Portland, Oregon | Keystone Beaver Strategies";
+const siteDescription =
+  "Portland, Oregon beaver coexistence specialists. We resolve beaver conflicts with pond levelers, culvert protection, and tree caging — preventing flooding while supporting beaver restoration and healthy wetlands.";
 
 export const metadata: Metadata = {
-  title: "Keystone Beaver Strategies LLC",
-  description: "Portland Oregon based beaver coexistence specialist",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: siteTitle,
+    template: "%s | Keystone Beaver Strategies",
+  },
+  description: siteDescription,
+  keywords: [
+    "beaver conflict",
+    "beaver coexistence",
+    "beaver restoration",
+    "beaver management Oregon",
+    "beaver problems Portland",
+    "pond leveler",
+    "flow device",
+    "beaver deceiver",
+    "culvert protection",
+    "tree caging",
+    "beaver dam flooding",
+    "nonlethal beaver management",
+    "process-based restoration",
+  ],
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
-    title: "Keystone Beaver Strategies LLC",
-    description: "Portland Oregon based beaver coexistence specialist",
+    title: siteTitle,
+    description: siteDescription,
+    url: siteUrl,
+    siteName: "Keystone Beaver Strategies",
+    locale: "en_US",
     type: "website",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Beaver dam holding back a wetland pond",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Keystone Beaver Strategies LLC",
-    description: "Portland Oregon based beaver coexistence specialist",
+    title: siteTitle,
+    description: siteDescription,
+    images: ["/og-image.jpg"],
   },
   icons: {
     icon: "/favicon.png",
@@ -61,7 +84,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <body
-        className={`${satoshi.variable} ${satoshi.className} ${jetbrainsMono.variable} ${workSans.variable} ${ebGaramond.variable} antialiased`}
+        className={`${satoshi.variable} ${satoshi.className} antialiased`}
       >
         {children}
         <Analytics />

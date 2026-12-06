@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { Menu, X, ChevronRight, Facebook, Instagram } from "lucide-react";
+import { Menu, X, ChevronRight, Instagram } from "lucide-react";
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -13,6 +13,7 @@ export default function Header() {
     { name: "Home", href: "#home", id: "home", icon: ChevronRight },
     { name: "Strategies", href: "#strategies", id: "strategies", icon: ChevronRight },
     { name: "Philosophy", href: "#values", id: "values", icon: ChevronRight },
+    { name: "Service Areas", href: "#service-areas", id: "service-areas", icon: ChevronRight },
     { name: "Contact", href: "#contact", id: "contact", icon: ChevronRight },
   ];
 
@@ -95,15 +96,6 @@ export default function Header() {
           >
             <Instagram className="w-5 h-5" />
           </Link>
-          <Link
-            href="https://www.facebook.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-gray-600 hover:text-orange-500 transition-colors"
-            aria-label="Facebook"
-          >
-            <Facebook className="w-5 h-5" />
-          </Link>
         </div>
       </header>
 
@@ -164,15 +156,6 @@ export default function Header() {
                 aria-label="Instagram"
               >
                 <Instagram className="w-5 h-5" />
-              </Link>
-              <Link
-                href="https://www.facebook.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-gray-600 hover:text-orange-500 transition-colors"
-                aria-label="Facebook"
-              >
-                <Facebook className="w-5 h-5" />
               </Link>
             </div>
           </div>

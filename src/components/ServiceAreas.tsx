@@ -6,47 +6,48 @@ import { MapPin } from 'lucide-react';
 export default function ServiceAreas() {
   const areas = [
     {
-      name: 'Portland Core and West Hills',
-      description: 'Serving the heart of Portland and surrounding hillside communities',
+      name: 'Portland Metro and West Hills',
+      description:
+        'Beaver conflict solutions for Portland neighborhoods, parks, and hillside properties',
     },
     {
       name: 'Tualatin River Watershed',
-      description: 'Coverage across the Tualatin River basin and tributaries',
+      description:
+        'Coexistence and restoration work across the Tualatin River basin and its tributaries',
     },
     {
       name: 'Johnson Creek Watershed',
-      description: 'Supporting communities throughout the Johnson Creek system',
+      description:
+        'Flooding prevention and habitat protection throughout the Johnson Creek system',
     },
   ];
 
   return (
-    <Section id="service-areas" backgroundColor="gray">
+    <Section id="service-areas" backgroundColor="white">
       <Container>
-        <div className="text-center mb-16">
+        <div className="mb-16 pl-4 md:pl-8">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
             Service Areas
           </h2>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            We provide beaver coexistence solutions throughout the Portland metro area
-            and surrounding watersheds
+          <p className="text-lg text-gray-600 max-w-2xl">
+            Beaver coexistence services throughout the Portland, Oregon metro area and
+            surrounding watersheds
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {areas.map((area, index) => (
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pl-4 md:pl-8">
+          {areas.map((area) => (
             <div
-              key={index}
-              className="bg-gradient-to-br from-blue-50 to-green-50 rounded-lg p-6 border-2 border-blue-100 hover:border-blue-300 transition-colors"
+              key={area.name}
+              className="bg-gray-100 rounded-lg p-6 shadow-md hover:shadow-xl transition-shadow"
             >
               <div className="flex items-start gap-3">
-                <div className="flex-shrink-0 mt-1">
-                  <MapPin className="w-6 h-6 text-blue-600" />
+                <div className="bg-orange-500 rounded-sm flex-shrink-0 mt-1 p-1">
+                  <MapPin className="w-5 h-5 text-white" />
                 </div>
                 <div>
-                  <h3 className="text-lg font-bold text-gray-900 mb-2">
-                    {area.name}
-                  </h3>
-                  <p className="text-gray-600 text-sm">{area.description}</p>
+                  <h3 className="text-lg font-bold text-gray-900 mb-2">{area.name}</h3>
+                  <p className="text-gray-700 text-sm leading-relaxed">{area.description}</p>
                 </div>
               </div>
             </div>

@@ -12,6 +12,7 @@ export default function Strategies() {
       description:
         'Pond levelers are flow devices installed through beaver dams to regulate water levels without triggering their building instincts. By quietly draining excess water, they prevent flooding of roads, fields, or yards while allowing beavers to maintain their habitat. This coexistence tool protects property and preserves the ecological value of wetlands',
       image: '/Pond Leveler 1.jpeg',
+      alt: 'Pond leveler flow device installed through a beaver dam to control flooding',
       icon: <Waves className="w-5 h-5 text-white" />,
     },
     {
@@ -20,6 +21,7 @@ export default function Strategies() {
       description:
         'Beavers often target culverts for damming, which can block water flow and cause costly flooding or road damage. Culvert protection devices provide a humane, effective solution—maintaining natural beaver activity while keeping infrastructure safe. We design and install barriers that balance ecosystem needs with property and community resilience',
       image: '/Culvert Clogged.jpeg',
+      alt: 'Culvert inlet in a beaver pond packed with sticks from beaver damming',
       icon: <Shield className="w-5 h-5 text-white" />,
     },
     {
@@ -28,6 +30,7 @@ export default function Strategies() {
       description:
         'We protect vulnerable trees from beaver chewing by installing sturdy wire mesh around trunks. This simple, non-invasive method allows beavers to thrive without losing valuable shade trees, riparian buffers, or landscaping. Tree caging balances ecological benefits with landowner needs, ensuring both forests and waterways remain resilient',
       image: '/Chewed Tree.jpeg',
+      alt: 'Tree trunk chewed by beavers, protected with wire mesh tree caging',
       icon: <TreePine className="w-5 h-5 text-white" />,
     },
   ];
@@ -53,7 +56,8 @@ export default function Strategies() {
               <div className="relative h-64 md:h-auto md:w-2/5 flex-shrink-0">
                 <Image
                   src={strategy.image}
-                  alt={strategy.title}
+                  alt={strategy.alt}
+                  sizes="(min-width: 768px) 40vw, 100vw"
                   fill
                   className="object-cover"
                 />
