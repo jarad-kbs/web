@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { JetBrains_Mono } from "next/font/google";
 import localFont from "next/font/local";
 import { Analytics } from "@vercel/analytics/react";
 import "./globals.css";
@@ -17,9 +18,9 @@ const satoshi = localFont({
   variable: "--font-satoshi",
 });
 
-const ebGaramond = localFont({
-  src: "../../public/fonts/EBGaramond-Variable.woff2",
-  variable: "--font-eb-garamond",
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-jetbrains-mono",
 });
 
 const siteUrl = "https://www.keystonebeaverstrategies.com";
@@ -94,7 +95,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth scroll-pt-20">
       <body
-        className={`${satoshi.variable} ${satoshi.className} ${ebGaramond.variable} antialiased`}
+        className={`${satoshi.variable} ${satoshi.className} ${jetbrainsMono.variable} antialiased`}
       >
         {children}
         <Analytics />

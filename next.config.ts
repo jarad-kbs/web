@@ -1,7 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  turbopack: {
+    // A stray package-lock.json in the home directory otherwise makes Next
+    // infer the wrong workspace root, which breaks file watching in dev.
+    root: __dirname,
+  },
 };
 
 export default nextConfig;

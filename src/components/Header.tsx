@@ -47,7 +47,7 @@ export default function Header() {
             height={48}
             priority
           />
-          <span className="hidden sm:block font-serif text-lg font-semibold text-gray-900 leading-tight">
+          <span className="hidden sm:block font-mono text-base font-bold text-gray-900 leading-tight">
             Keystone Beaver Strategies
           </span>
         </Link>

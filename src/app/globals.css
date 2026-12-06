@@ -33,7 +33,7 @@
   --color-primary: var(--primary);
   --color-accent: var(--accent);
   --font-sans: var(--font-satoshi);
-  --font-serif: var(--font-eb-garamond);
+  --font-mono: var(--font-jetbrains-mono);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -52,6 +52,6 @@ body {
 h1,
 h2,
 h3 {
-  font-family: var(--font-eb-garamond), Georgia, serif;
-  letter-spacing: -0.01em;
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
+  letter-spacing: -0.02em;
 }
