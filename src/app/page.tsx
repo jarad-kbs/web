@@ -17,7 +17,7 @@ const jsonLd = {
   logo: 'https://www.keystonebeaverstrategies.com/beaver-logo.svg',
   image: 'https://www.keystonebeaverstrategies.com/og-image.jpg',
   description:
-    'Beaver coexistence specialists in Portland, Oregon. Nonlethal beaver conflict solutions including pond levelers, culvert protection, and tree caging that prevent flooding while supporting beaver restoration.',
+    'Beaver consulting firm in Portland, Oregon. Nonlethal beaver conflict solutions and beaver damage prevention, including pond levelers, culvert protection, and tree caging that prevent flooding while supporting beaver restoration.',
   email: 'jarad@keystonebeaverstrategies.com',
   telephone: '+1-603-581-3197',
   address: {
@@ -33,6 +33,8 @@ const jsonLd = {
     { '@type': 'State', name: 'Oregon' },
   ],
   knowsAbout: [
+    'Beaver consulting',
+    'Beaver damage prevention',
     'Beaver conflict resolution',
     'Beaver coexistence',
     'Beaver restoration',
@@ -49,7 +51,8 @@ const jsonLd = {
       'Pond leveler installation',
       'Culvert protection',
       'Tree caging',
-      'Beaver conflict consultation',
+      'Beaver consulting and site assessment',
+      'Beaver damage prevention',
     ].map((name) => ({
       '@type': 'Offer',
       itemOffered: { '@type': 'Service', name },

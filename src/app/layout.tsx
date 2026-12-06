@@ -24,9 +24,9 @@ const ebGaramond = localFont({
 
 const siteUrl = "https://www.keystonebeaverstrategies.com";
 const siteTitle =
-  "Beaver Conflict Solutions & Coexistence | Portland, Oregon | Keystone Beaver Strategies";
+  "Beaver Consulting & Conflict Solutions | Portland, Oregon | Keystone Beaver Strategies";
 const siteDescription =
-  "Portland, Oregon beaver coexistence specialists. We resolve beaver conflicts with pond levelers, culvert protection, and tree caging — preventing flooding while supporting beaver restoration and healthy wetlands.";
+  "Beaver consulting firm in Portland, Oregon. We resolve beaver conflicts and prevent beaver damage with pond levelers, culvert protection, and tree caging — stopping flooding while supporting beaver coexistence and restoration.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -36,6 +36,11 @@ export const metadata: Metadata = {
   },
   description: siteDescription,
   keywords: [
+    "beaver consulting",
+    "beaver consultant",
+    "beaver consulting firm",
+    "beaver prevention",
+    "beaver damage prevention",
     "beaver conflict",
     "beaver coexistence",
     "beaver restoration",
