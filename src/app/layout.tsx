@@ -17,6 +17,11 @@ const satoshi = localFont({
   variable: "--font-satoshi",
 });
 
+const ebGaramond = localFont({
+  src: "../../public/fonts/EBGaramond-Variable.woff2",
+  variable: "--font-eb-garamond",
+});
+
 const siteUrl = "https://www.keystonebeaverstrategies.com";
 const siteTitle =
   "Beaver Conflict Solutions & Coexistence | Portland, Oregon | Keystone Beaver Strategies";
@@ -82,9 +87,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="en" className="scroll-smooth scroll-pt-20">
       <body
-        className={`${satoshi.variable} ${satoshi.className} antialiased`}
+        className={`${satoshi.variable} ${satoshi.className} ${ebGaramond.variable} antialiased`}
       >
         {children}
         <Analytics />

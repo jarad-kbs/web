@@ -79,7 +79,7 @@ export default function Home() {
       </div>
 
       <Header />
-      <main className="md:ml-24 relative z-10">
+      <main className="relative z-10">
         {/* Text Section */}
         <div id="home" className="px-6 md:px-12 py-16 md:py-24 min-h-[600px] md:min-h-[700px] flex items-center">
           <div className="max-w-4xl bg-black/20 backdrop-blur-sm p-8 rounded-2xl">

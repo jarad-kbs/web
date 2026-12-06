@@ -33,6 +33,7 @@
   --color-primary: var(--primary);
   --color-accent: var(--accent);
   --font-sans: var(--font-satoshi);
+  --font-serif: var(--font-eb-garamond);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -46,4 +47,11 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-satoshi), sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-eb-garamond), Georgia, serif;
+  letter-spacing: -0.01em;
 }

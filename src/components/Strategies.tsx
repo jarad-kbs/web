@@ -71,7 +71,7 @@ export default function Strategies() {
                     {strategy.title}
                   </h3>
                 </div>
-                <p className="text-sm italic text-gray-700 mb-3">
+                <p className="text-xs font-semibold uppercase tracking-widest text-gray-500 mb-3">
                   {strategy.subtitle}
                 </p>
                 <p className="text-gray-700 leading-relaxed">

@@ -7,7 +7,7 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-white text-gray-900 py-12 ml-6 md:ml-36 relative z-10 shadow-2xl">
+    <footer className="bg-white text-gray-900 py-12 relative z-10 shadow-2xl">
       <Container>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Company Info */}

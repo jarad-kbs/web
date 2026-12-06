@@ -1,6 +1,5 @@
 import React from 'react';
 import Container from './ui/Container';
-import Card from './ui/Card';
 import Section from './ui/Section';
 import { Globe2, ShieldCheck, ClipboardCheck } from 'lucide-react';
 
@@ -41,13 +40,13 @@ export default function Philosophy() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pl-4 md:pl-8">
           {principles.map((principle, index) => (
             <div key={index} className="flex flex-col items-center text-center">
-              <div className="mb-4 drop-shadow-[0_4px_8px_rgba(0,0,0,0.8)]">
+              <div className="mb-4">
                 {principle.icon}
               </div>
-              <h3 className="text-xl font-bold text-white mb-3 drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
+              <h3 className="text-xl font-bold text-white mb-3">
                 {principle.title}
               </h3>
-              <p className="text-gray-300 leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.6)]">
+              <p className="text-gray-300 leading-relaxed">
                 {principle.description}
               </p>
             </div>
